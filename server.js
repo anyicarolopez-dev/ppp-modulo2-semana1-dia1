@@ -6,7 +6,7 @@ const puerto = 3000
 app.use(express.text())
 
 app.get("/", (req, res) => {
-  res.send("Bienvenida comunidad. Este es un servidor Express para comunicación digital responsable.")
+  res.send("Hola comunidad. Este es un servidor Express para comunicación digital responsable.")
 })
 
 app.get("/campania", (req, res) => {
@@ -32,6 +32,7 @@ app.use((req, res) => {
 
 app.listen(puerto, () => {
   console.log("Servidor Express funcionando en http://localhost:3000")
+  
   console.log("Rutas disponibles:")
   console.log("GET  /")
   console.log("GET  /campania")
